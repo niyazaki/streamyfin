@@ -68,7 +68,7 @@ export const JellyseerrSettings = () => {
       <View>
         {jellyseerrUser ? (
           <>
-            <ListGroup title={"Jellyseerr"}>
+            <ListGroup title={"Seerr"}>
               <ListItem
                 title={t(
                   "home.settings.plugins.jellyseerr.total_media_requests",
