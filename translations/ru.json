@@ -106,7 +106,7 @@
       "a_free_and_open_source_client_for_jellyfin": "Бесплатный клиент для Jellyfin с открытым кодом.",
       "features_title": "Функции",
       "features_description": "Streamyfin имеет множество функций и интегрируется с широким спектром программ, которое вы можете найти в меню настроек:",
-      "jellyseerr_feature_description": "Подключитесь к Jellyseerr и запрашивайте фильмы прямо в приложении.",
+      "jellyseerr_feature_description": "Подключитесь к Seerr и запрашивайте фильмы прямо в приложении.",
       "downloads_feature_title": "Загрузки",
       "downloads_feature_description": "Скачивайте фильмы и сериалы для просмотра без интернета. Используйте стандартный способ или установите сервер оптимизации для загрузки файлов в фоновом режиме.",
       "chromecast_feature_description": "Транслируйте фильмы и сериалы на ваши устройства с поддержкой Chromecast.",
@@ -331,7 +331,7 @@
           "movie_quota_days": "Дни квоты на фильмы",
           "tv_quota_limit": "Ограничение квоты на сериалы",
           "tv_quota_days": "Дни квоты на сериалы",
-          "reset_jellyseerr_config_button": "Сбросить конфигурацию Jellyseerr",
+          "reset_jellyseerr_config_button": "Сбросить конфигурацию Seerr",
           "unlimited": "Неограниченно",
           "plus_n_more": "+{{n}} больше",
           "order_by": {
@@ -768,8 +768,8 @@
     "request_selected": "Request Selected",
     "n_selected": "{{count}} selected",
     "toasts": {
-      "jellyseer_does_not_meet_requirements": "Сервер Jellyseerr не соответствует минимальным требованиям версии! Пожалуйста, обновите до версии не ниже 2.0.0",
-      "jellyseerr_test_failed": "Тест Jellyseerr не пройден. Попробуйте еще раз.",
+      "jellyseer_does_not_meet_requirements": "Сервер Seerr не соответствует минимальным требованиям версии! Пожалуйста, обновите до версии не ниже 2.0.0",
+      "jellyseerr_test_failed": "Тест Seerr не пройден. Попробуйте еще раз.",
       "failed_to_test_jellyseerr_server_url": "Не удалось проверить URL-адрес сервера Seerr",
       "issue_submitted": "Проблема отправлена!",
       "requested_item": "Запрошено {{item}}!",
